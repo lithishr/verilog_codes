@@ -1,0 +1,17 @@
+D:/modelsim/fulladder_df.v {1 {vlog -work work -stats=none D:/modelsim/fulladder_df.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module fulladder
+-- Compiling module half_addr
+
+Top level modules:
+	fulladder
+	half_addr
+
+} {} {}} D:/modelsim/fulladder_tb.v {1 {vlog -work work -stats=none D:/modelsim/fulladder_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module fulladder_tb
+
+Top level modules:
+	fulladder_tb
+
+} {} {}}

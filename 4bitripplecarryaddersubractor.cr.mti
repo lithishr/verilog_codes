@@ -1,0 +1,17 @@
+D:/modelsim/4bras.v {1 {vlog -work work -stats=none D:/modelsim/4bras.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module fulladder
+-- Compiling module bit_xor
+-- Compiling module ripple_sa
+
+Top level modules:
+	ripple_sa
+
+} {} {}} D:/modelsim/ripple_sa_tb.v {1 {vlog -work work -stats=none D:/modelsim/ripple_sa_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module ripple_sa_tb
+
+Top level modules:
+	ripple_sa_tb
+
+} {} {}}

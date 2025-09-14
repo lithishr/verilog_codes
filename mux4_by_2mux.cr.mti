@@ -1,0 +1,16 @@
+D:/modelsim/mux_fourbytwo_db.v {1 {vlog -work work -stats=none D:/modelsim/mux_fourbytwo_db.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module mux2
+-- Compiling module mux4
+
+Top level modules:
+	mux4
+
+} {} {}} D:/modelsim/mux4by2_tb.v {1 {vlog -work work -stats=none D:/modelsim/mux4by2_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module tb_mux4
+
+Top level modules:
+	tb_mux4
+
+} {} {}}

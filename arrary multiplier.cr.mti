@@ -1,0 +1,17 @@
+D:/modelsim/arrar_multiplyer_tb.v {1 {vlog -work work -stats=none D:/modelsim/arrar_multiplyer_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module arrary_TB
+
+Top level modules:
+	arrary_TB
+
+} {} {}} {D:/modelsim/array designfile.v} {1 {vlog -work work -stats=none {D:/modelsim/array designfile.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module halfadder
+-- Compiling module fulladder
+-- Compiling module array_multiplyer
+
+Top level modules:
+	array_multiplyer
+
+} {} {}}

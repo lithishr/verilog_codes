@@ -1,0 +1,15 @@
+D:/modelsim/excode.v {1 {vlog -work work -stats=none D:/modelsim/excode.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module excode
+
+Top level modules:
+	excode
+
+} {} {}} D:/modelsim/excode_tb.v {1 {vlog -work work -stats=none D:/modelsim/excode_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module excode_tb
+
+Top level modules:
+	excode_tb
+
+} {} {}}

@@ -1,0 +1,15 @@
+D:/modelsim/fullsubracter_designfile.v {1 {vlog -work work -stats=none D:/modelsim/fullsubracter_designfile.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module fullsubtractor
+
+Top level modules:
+	fullsubtractor
+
+} {} {}} D:/modelsim/fullsubtractor_tb.v {1 {vlog -work work -stats=none D:/modelsim/fullsubtractor_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module fullsubtractor_tb
+
+Top level modules:
+	fullsubtractor_tb
+
+} {} {}}

@@ -1,0 +1,15 @@
+D:/modelsim/ha_df.v {1 {vlog -work work -stats=none D:/modelsim/ha_df.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module half_adder
+
+Top level modules:
+	half_adder
+
+} {} {}} D:/modelsim/ha_tb.v {1 {vlog -work work -stats=none D:/modelsim/ha_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module tb_top
+
+Top level modules:
+	tb_top
+
+} {} {}}

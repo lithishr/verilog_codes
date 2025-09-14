@@ -1,0 +1,15 @@
+D:/modelsim/priority_tb.v {1 {vlog -work work -stats=none D:/modelsim/priority_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module priority_tb
+
+Top level modules:
+	priority_tb
+
+} {} {}} D:/modelsim/priority_db.v {1 {vlog -work work -stats=none D:/modelsim/priority_db.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module parioriy
+
+Top level modules:
+	parioriy
+
+} {} {}}

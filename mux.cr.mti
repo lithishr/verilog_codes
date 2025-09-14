@@ -1,0 +1,15 @@
+D:/modelsim/mux_tb.v {1 {vlog -work work -stats=none D:/modelsim/mux_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module mux_tb
+
+Top level modules:
+	mux_tb
+
+} {} {}} D:/modelsim/mux2_1.v {1 {vlog -work work -stats=none D:/modelsim/mux2_1.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module mux
+
+Top level modules:
+	mux
+
+} {} {}}

@@ -1,0 +1,181 @@
+$date
+	Mon Sep 08 10:26:30 2025
+$end
+$version
+	ModelSim Version 2020.1
+$end
+$timescale
+	1ps
+$end
+
+$scope module RCA_TB $end
+$var wire 1 ! S [3] $end
+$var wire 1 " S [2] $end
+$var wire 1 # S [1] $end
+$var wire 1 $ S [0] $end
+$var wire 1 % Cout [3] $end
+$var wire 1 & Cout [2] $end
+$var wire 1 ' Cout [1] $end
+$var wire 1 ( Cout [0] $end
+$var reg 4 ) A [3:0] $end
+$var reg 4 * B [3:0] $end
+$var reg 1 + Cin $end
+$var wire 1 , add [4] $end
+$var wire 1 - add [3] $end
+$var wire 1 . add [2] $end
+$var wire 1 / add [1] $end
+$var wire 1 0 add [0] $end
+
+$scope module rca $end
+$var parameter 32 1 size $end
+$var wire 1 2 a [3] $end
+$var wire 1 3 a [2] $end
+$var wire 1 4 a [1] $end
+$var wire 1 5 a [0] $end
+$var wire 1 6 b [3] $end
+$var wire 1 7 b [2] $end
+$var wire 1 8 b [1] $end
+$var wire 1 9 b [0] $end
+$var wire 1 : cin $end
+$var wire 1 ! sum [3] $end
+$var wire 1 " sum [2] $end
+$var wire 1 # sum [1] $end
+$var wire 1 $ sum [0] $end
+$var wire 1 % carry [3] $end
+$var wire 1 & carry [2] $end
+$var wire 1 ' carry [1] $end
+$var wire 1 ( carry [0] $end
+
+$scope begin genblk1[3] $end
+$var parameter 32 ; g $end
+
+$scope module fa $end
+$var wire 1 2 a $end
+$var wire 1 6 b $end
+$var wire 1 & cin $end
+$var wire 1 ! sum $end
+$var wire 1 % carry $end
+$upscope $end
+$upscope $end
+
+$scope begin genblk1[2] $end
+$var parameter 32 < g $end
+
+$scope module fa $end
+$var wire 1 3 a $end
+$var wire 1 7 b $end
+$var wire 1 ' cin $end
+$var wire 1 " sum $end
+$var wire 1 & carry $end
+$upscope $end
+$upscope $end
+
+$scope begin genblk1[1] $end
+$var parameter 32 = g $end
+
+$scope module fa $end
+$var wire 1 4 a $end
+$var wire 1 8 b $end
+$var wire 1 ( cin $end
+$var wire 1 # sum $end
+$var wire 1 ' carry $end
+$upscope $end
+$upscope $end
+
+$scope module fa0 $end
+$var wire 1 5 a $end
+$var wire 1 9 b $end
+$var wire 1 : cin $end
+$var wire 1 $ sum $end
+$var wire 1 ( carry $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b1 )
+b0 *
+0+
+b100 1
+b1 =
+b10 <
+b11 ;
+1$
+0#
+0"
+0!
+0(
+0'
+0&
+0%
+10
+0/
+0.
+0-
+0,
+0:
+09
+08
+07
+06
+15
+04
+03
+02
+$end
+#3
+b10 )
+b100 *
+1+
+17
+05
+14
+1:
+1#
+1"
+1/
+1.
+#6
+b1011 )
+b110 *
+0+
+18
+15
+12
+0:
+1!
+0#
+1'
+0"
+1&
+0!
+1%
+0/
+0.
+1,
+#9
+b101 )
+b11 *
+1+
+19
+07
+04
+13
+02
+1:
+1!
+0%
+1#
+0'
+1"
+0&
+1(
+0#
+1'
+0!
+0"
+1&
+1!
+1-
+0,

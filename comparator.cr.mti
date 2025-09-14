@@ -1,0 +1,15 @@
+D:/modelsim/comaparator_db.v {1 {vlog -work work -stats=none D:/modelsim/comaparator_db.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module comparator
+
+Top level modules:
+	comparator
+
+} {} {}} D:/modelsim/comparator_tb.v {1 {vlog -work work -stats=none D:/modelsim/comparator_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module tb
+
+Top level modules:
+	tb
+
+} {} {}}

@@ -1,0 +1,15 @@
+D:/modelsim/testbench.v {1 {vlog -work work -stats=none D:/modelsim/testbench.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module encoder_tb
+
+Top level modules:
+	encoder_tb
+
+} {} {}} D:/modelsim/bn_db.v {1 {vlog -work work -stats=none D:/modelsim/bn_db.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module binaryencoder
+
+Top level modules:
+	binaryencoder
+
+} {} {}}

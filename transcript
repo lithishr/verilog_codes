@@ -1,0 +1,54 @@
+# Reading pref.tcl
+# Loading project comparator
+# reading D:/modelsim/modelsim_ase/win32aloem/../modelsim.ini
+# Loading project arrary multiplier
+# Compile of array designfile.v failed with 1 errors.
+# Compile of array designfile.v was successful.
+# Compile of array designfile.v failed with 4 errors.
+# Compile of array designfile.v failed with 4 errors.
+# Compile of array designfile.v failed with 2 errors.
+# Compile of array designfile.v failed with 2 errors.
+# Compile of array designfile.v failed with 1 errors.
+# Compile of array designfile.v was successful with warnings.
+# Compile of array designfile.v failed with 1 errors.
+# Compile of array designfile.v failed with 1 errors.
+# Compile of array designfile.v failed with 1 errors.
+# Compile of array designfile.v failed with 15 errors.
+# Compile of array designfile.v failed with 1 errors.
+# Compile of array designfile.v failed with 1 errors.
+# Compile of array designfile.v was successful.
+# Compile of arrar_multiplyer_tb.v was successful.
+# Compile of array designfile.v was successful.
+# Compile of arrar_multiplyer_tb.v was successful.
+# 2 compiles, 0 failed with no errors.
+# Load canceled
+# Compile of arrar_multiplyer_tb.v was successful.
+# Compile of array designfile.v was successful.
+# Compile of arrar_multiplyer_tb.v was successful.
+# 2 compiles, 0 failed with no errors.
+# Load canceled
+# Compile of arrar_multiplyer_tb.v was successful.
+vsim -gui work.arrary_TB
+# vsim -gui work.arrary_TB 
+# Start time: 19:35:20 on Sep 14,2025
+# Loading work.arrary_TB
+# Loading work.array_multiplyer
+# Loading work.halfadder
+# Loading work.fulladder
+run
+# A = 0001, B = 0000 --> P = 00000000, P(dec) = 0
+# A = 0111, B = 0101 --> P = 00100011, P(dec) = 35
+# A = 1000, B = 1001 --> P = 01001000, P(dec) = 72
+# A = 1111, B = 1111 --> P = 11100001, P(dec) = 225
+# ** Note: $finish    : D:/modelsim/arrar_multiplyer_tb.v(14)
+#    Time: 40 ps  Iteration: 0  Instance: /arrary_TB
+# 1
+# Break in Module arrary_TB at D:/modelsim/arrar_multiplyer_tb.v line 14
+# Compile of array designfile.v was successful.
+# Compile of arrar_multiplyer_tb.v was successful.
+# 2 compiles, 0 failed with no errors.
+add wave -position insertpoint sim:/arrary_TB/*
+add wave -position insertpoint sim:/arrary_TB/*
+run
+# End time: 19:37:14 on Sep 14,2025, Elapsed time: 0:01:54
+# Errors: 0, Warnings: 26

@@ -1,0 +1,21 @@
+module encoder_tb;
+reg[7:0]d;
+wire[2:0]y;
+
+binaryencoder b1(d,y);
+always@(*)
+case(d)
+  8'h01: y = 3'b000;
+  8'h02: y = 3'b001;
+  8'h04: y = 3'b010;
+  8'h08: y = 3'b011;
+  8'h10: y = 3'b100;
+  8'h20: y = 3'b101;
+  8'h40: y = 3'b110;
+  8'h80: y = 3'b111;
+  default: begin
+    y = 3'bxxx;  
+    $display("Invalid input");
+  end
+endcase
+endmodule
